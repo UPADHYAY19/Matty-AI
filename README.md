@@ -1,0 +1,26 @@
+# 🚀 Matty AI
+
+## 🔧 Features
+- User and Admin Signin/Signup
+- Email OTP verification
+- **Drag-and-Drop Editor**: Intuitive interface for moving, resizing, and aligning elements
+- **Templates Library**: Ready-made templates for social media, posters, business cards, and more, created by the admin
+- **Customizable Elements**: Edit text, colors, fonts, background images, and layouts
+- **Text Styles and Fonts**: Pre-styled typography sets and font pairing
+- **Text Effects**: Shadows, outlines, curves, and animation effects
+- Design Redo and Undo
+- Design Save and Download
+
+## 📦 Installation
+
+```bash
+cd folder_name
+
+npm install
+npm install nodemon
+
+cd frontend
+
+npm install
+
+
